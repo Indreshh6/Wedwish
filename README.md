@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # WedWish — Digital Wedding Invitation Management System
 
 A PHP + MySQL mini-project for XAMPP. It includes customer/admin authentication, invitation creation and editing, ten starter templates, event schedules, image uploads, public invitations, QR image links, guest lists and RSVP tracking.
@@ -54,3 +55,6 @@ The demo password is intentionally simple for local demonstration only. Change i
 
 ## Scope notes
 This is a locally runnable educational starter, not a production SaaS release. The invitation design catalogue uses reusable CSS previews rather than ten separately art-directed graphic files. Music playback and automated invitation delivery are not included; the project does not ship copyrighted music or a mail/SMS gateway.
+=======
+# Wedwish
+>>>>>>> 558c154299790938e698abb4738d271bc382e742
